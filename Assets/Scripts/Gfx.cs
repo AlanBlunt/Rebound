@@ -7,18 +7,14 @@ public static class Gfx
 {
     static Material template;
 
-    public static Material Mat(Color c)
-    {
-        if (template == null)
-        {
-            GameObject p = GameObject.CreatePrimitive(PrimitiveType.Cube);
-            template = p.GetComponent<Renderer>().sharedMaterial;
-            Object.Destroy(p);
-        }
-        Material m = new Material(template);
-        m.color = c;
-        return m;
-    }
+public static Material Mat(Color c)
+{
+    if (template == null)
+        template = Resources.Load<Material>("BaseURP");
+    Material m = new Material(template);
+    m.color = c;
+    return m;
+}
 
     public static GameObject Prim(PrimitiveType type, Color c)
     {

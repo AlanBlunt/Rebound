@@ -5,7 +5,6 @@ using UnityEngine;
 public class PlatformSpawner : MonoBehaviour
 {
     public const float Spacing = 3.4f;
-
     public List<Platform> platforms = new List<Platform>();
     public float widthBonus; // raised by the "Wide Pads" upgrade
 
